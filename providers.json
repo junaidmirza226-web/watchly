@@ -415,6 +415,23 @@
       "total_checks": 60,
       "successful_checks": 0,
       "uptime_percentage": 0.0
+    },
+    {
+      "name": "AutoEmbed Pro",
+      "baseUrl": "https://autoembed.pro",
+      "enabled": true,
+      "priority": 33,
+      "type": "EMBED",
+      "requiresReferer": true,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "status": "up",
+      "response_time_ms": 584.9,
+      "last_checked": "2026-12-06T11:38:06.563305+00:00",
+      "discovered_at": "2026-12-06T11:38:06.563305+00:00",
+      "uptime_percentage": 100.0,
+      "total_checks": 1,
+      "successful_checks": 1,
+      "consecutive_failures": 0
     }
   ]
 }
